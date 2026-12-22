@@ -451,7 +451,7 @@
   .pv-lines span::after{content:"";position:absolute;left:calc(100% + 8px);top:-2px;width:16px;height:11px;border-radius:3px;background:rgba(255,255,255,.14)}
 
   /* ---------- Contacto ---------- */
-  .mail,.whats{
+  .mail{
     display:flex;
     align-items:center;
     gap:14px;
@@ -472,10 +472,10 @@
     transition:background-color .15s ease,border-color .15s ease;
   }
   .mail{margin-top:32px}
-  .mail .tile,.whats .tile{margin-bottom:0}
-  .mail svg,.whats svg{width:18px;height:18px;color:var(--primary)}
+  .mail .tile{margin-bottom:0}
+  .mail svg{width:18px;height:18px;color:var(--primary)}
   @media (hover:hover) and (pointer:fine){
-    .mail:hover,.whats:hover{background:rgba(15,20,28,.72);border-color:var(--border-strong)}
+    .mail:hover{background:rgba(15,20,28,.72);border-color:var(--border-strong)}
   }
 
   footer{
@@ -571,7 +571,7 @@
     .card p{font-size:13px}
     .demos{grid-template-columns:1fr;margin-top:28px}
     .demo-preview{height:124px}
-    .mail,.whats{padding:12px 14px}
+    .mail{padding:12px 14px}
   }
 
   @media (max-width:360px){
@@ -719,10 +719,6 @@
       <a class="mail" href="mailto:leoquiroga221@gmail.com" data-reveal style="--d:0ms">
         <span class="tile"><i data-lucide="mail"></i></span>
         leoquiroga221@gmail.com
-      </a>
-      <a class="whats" href="https://wa.me/543743590442" target="_blank" rel="noopener" data-reveal style="--d:70ms">
-        <span class="tile"><i data-lucide="phone"></i></span>
-        +54 3743 590442
       </a>
     </section>
   </main>
